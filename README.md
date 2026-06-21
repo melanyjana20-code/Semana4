@@ -22,7 +22,7 @@ Este sistema es una aplicación modular básica diseñada bajo el paradigma de P
 │
 
 └── main.py - Controlador principal y punto de inicio del software.
-
+```
 ## **REFLEXIÓN SOBRE LA IMPORTANCIA DE MODULARIZAR EL SOFTWARE:**
 La modularización y la separación de responsabilidades son prácticas esenciales en la ingeniería de software por los siguientes motivos:
 
